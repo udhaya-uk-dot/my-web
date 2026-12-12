@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Udhaya Kumar - UI/UX Designer Portfolio</title>
+    <meta name="description" content="Portfolio of Udhaya Kumar, UI/UX Designer and Software Engineer.">
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">LOGO</a>
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About me</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact me</a>
+            </nav>
+            <a href="#contact" class="btn btn-primary">Hire Me</a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="greeting">Hi I am</p>
+                <h2 class="name">Udhaya Kumar</h2>
+                <h1 class="role">UI/UX designer</h1>
+                <p class="description">
+                    A passionate UI/UX Designer and Software Engineer dedicated to crafting intuitive, engaging, and
+                    aesthetically pleasing digital experiences.
+                </p>
+                <div class="socials">
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-dribbble"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-behance"></i></a>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="udhaya kumar s.pdf" class="btn btn-secondary" download>Download CV</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-backdrop"></div>
+                <img src="hero.jpg" alt="Udhaya Kumar Portrait" class="hero-image">
+
+                <div class="floating-stats">
+                    <div class="stat-card stat-left">
+                        <span class="stat-number">20+</span>
+                        <span class="stat-text">Project done</span>
+                    </div>
+                    <div class="stat-card stat-right">
+                        <span class="stat-number">80+</span>
+                        <span class="stat-text">Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>A software engineer, the modern-day architect of digital realms, weaving complex algorithms to
+                        build robust, scalable applications. With a keen eye for both function and form, I bridge the
+                        gap between technical execution and seamless user experiences.</p>
+                </div>
+                <div class="skills-container">
+                    <!-- Skill 1 -->
+                    <div class="skill">
+                        <div class="progress-circle" data-percent="90">
+                            <svg>
+                                <circle cx="60" cy="60" r="50"></circle>
+                                <circle cx="60" cy="60" r="50" class="progress"></circle>
+                            </svg>
+                            <div class="percent"><span>90</span>%</div>
+                        </div>
+                        <h3 class="skill-name">Adobe XD</h3>
+                    </div>
+                    <!-- Skill 2 -->
+                    <div class="skill">
+                        <div class="progress-circle" data-percent="85">
+                            <svg>
+                                <circle cx="60" cy="60" r="50"></circle>
+                                <circle cx="60" cy="60" r="50" class="progress"></circle>
+                            </svg>
+                            <div class="percent"><span>85</span>%</div>
+                        </div>
+                        <h3 class="skill-name">Adobe Photoshop</h3>
+                    </div>
+                    <!-- Skill 3 -->
+                    <div class="skill">
+                        <div class="progress-circle" data-percent="60">
+                            <svg>
+                                <circle cx="60" cy="60" r="50"></circle>
+                                <circle cx="60" cy="60" r="50" class="progress"></circle>
+                            </svg>
+                            <div class="percent"><span>60</span>%</div>
+                        </div>
+                        <h3 class="skill-name">Adobe Illustrator</h3>
+                    </div>
+                    <!-- Skill 4 -->
+                    <div class="skill">
+                        <div class="progress-circle" data-percent="70">
+                            <svg>
+                                <circle cx="60" cy="60" r="50"></circle>
+                                <circle cx="60" cy="60" r="50" class="progress"></circle>
+                            </svg>
+                            <div class="percent"><span>70</span>%</div>
+                        </div>
+                        <h3 class="skill-name">Adobe Premiere</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <p class="section-subtitle">Delivering high-quality digital solutions tailored to your needs.</p>
+
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <i class="fas fa-gem service-icon"></i>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-desc">Creating intuitive, user-centric interfaces that engage and delight users.
+                    </p>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="service-card">
+                    <i class="fas fa-laptop-code service-icon"></i>
+                    <h3 class="service-title">Web Design</h3>
+                    <p class="service-desc">Building responsive, fast, and modern websites tailored for all devices.</p>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <i class="fas fa-mobile-alt service-icon"></i>
+                    <h3 class="service-title">App Design</h3>
+                    <p class="service-desc">Designing scalable and attractive mobile application experiences.</p>
+                </div>
+                <!-- Service Card 4 -->
+                <div class="service-card">
+                    <i class="fas fa-paint-brush service-icon"></i>
+                    <h3 class="service-title">Graphic Design</h3>
+                    <p class="service-desc">Crafting compelling visuals and branding materials for your business.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section-padding">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ui-ux">UI/UX Design</button>
+                <button class="filter-btn" data-filter="app-mobile">App Mobile Design</button>
+                <button class="filter-btn" data-filter="app-desktop">App Desktop</button>
+                <button class="filter-btn" data-filter="braiding">Braiding</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-card" data-category="ui-ux">
+                    <div class="portfolio-img-wrapper">
+                        <img src="project_1.jpg" alt="Project 1" class="portfolio-img">
+                    </div>
+                    <div class="portfolio-info">
+                        <p class="portfolio-category">UI/UX Design</p>
+                        <h3 class="portfolio-name">Project Zero</h3>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="portfolio-card" data-category="app-mobile">
+                    <div class="portfolio-img-wrapper">
+                        <img src="project_2.jpg" alt="Project 2" class="portfolio-img">
+                    </div>
+                    <div class="portfolio-info">
+                        <p class="portfolio-category">App Mobile Design</p>
+                        <h3 class="portfolio-name">Fitness App Tracker</h3>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="portfolio-card" data-category="app-desktop">
+                    <div class="portfolio-img-wrapper">
+                        <img src="project_3.jpg" alt="Project 3" class="portfolio-img">
+                    </div>
+                    <div class="portfolio-info">
+                        <p class="portfolio-category">App Desktop</p>
+                        <h3 class="portfolio-name">Dashboard Analytics</h3>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="portfolio-card" data-category="ui-ux">
+                    <div class="portfolio-img-wrapper">
+                        <img src="project_4.jpg" alt="Project 4" class="portfolio-img">
+                    </div>
+                    <div class="portfolio-info">
+                        <p class="portfolio-category">UI/UX Design</p>
+                        <h3 class="portfolio-name">E-Commerce Flow</h3>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="portfolio-card" data-category="app-mobile">
+                    <div class="portfolio-img-wrapper">
+                        <img src="project_5.jpg" alt="Project 5" class="portfolio-img">
+                    </div>
+                    <div class="portfolio-info">
+                        <p class="portfolio-category">App Mobile Design</p>
+                        <h3 class="portfolio-name">Banking App Concept</h3>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="portfolio-card" data-category="braiding">
+                    <div class="portfolio-img-wrapper">
+                        <img src="project_6.jpg" alt="Project 6" class="portfolio-img">
+                    </div>
+                    <div class="portfolio-info">
+                        <p class="portfolio-category">Braiding</p>
+                        <h3 class="portfolio-name">Creative Graphic</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <h2 class="section-title">Testimonials</h2>
+
+            <div class="testimonial-carousel">
+                <div class="testimonial-card">
+                    <img src="testimonial_profile.jpg" alt="Client" class="testimonial-img">
+                    <p class="testimonial-quote">"Udhaya is a phenomenal designer. He was able to take our vague ideas
+                        and turn them into a stunning, user-friendly digital experience. We will definitely be working
+                        with him again!"</p>
+                    <h4 class="testimonial-name">John Doe</h4>
+                    <p class="testimonial-role">CEO, Tech Innovations</p>
+                </div>
+
+                <div class="carousel-pagination">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Me Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title">Contact me</h2>
+            <p class="section-subtitle">Cultivating Connections: Reach Out And Connect With Me</p>
+
+            <form class="contact-form">
+                <div class="form-row">
+                    <input type="text" placeholder="Name" class="form-input" required>
+                    <input type="email" placeholder="Email" class="form-input" required>
+                </div>
+                <select class="form-input" required>
+                    <option value="" disabled selected>Service Of Interest</option>
+                    <option value="ui-ux">UI/UX Design</option>
+                    <option value="web-dev">Web Development</option>
+                    <option value="app-design">App Design</option>
+                    <option value="other">Other</option>
+                </select>
+                <textarea placeholder="Project Details..." class="form-input" rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <a href="#" class="logo footer-logo">LOGO</a>
+            <nav class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About me</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact me</a>
+            </nav>
+            <div class="socials footer-socials">
+                <a href="" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-dribbble"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-behance"></i></a>
+            </div>
+            <p class="footer-info">
+                <i class="fas fa-envelope"></i> example@gmail.com &nbsp;&nbsp;|&nbsp;&nbsp;
+                <i class="fas fa-phone"></i> +1 234 567 8900
+            </p>
+            <p class="copyright">© 2024 LOGO All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
